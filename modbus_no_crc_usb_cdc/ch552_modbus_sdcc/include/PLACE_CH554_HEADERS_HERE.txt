@@ -1,0 +1,1 @@
+Placera ch554.h, ch554_usb.h och debug.h från Blinkinlabs/ch554_sdcc i denna mapp.
